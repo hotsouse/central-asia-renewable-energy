@@ -1,0 +1,21 @@
+{
+  "source_sha256": "2bdad46f9a6b7eb07a5b409c1f8e432ecfebcbc35305f9381c1f7995d120174c",
+  "python": "3.12.14",
+  "nsim": 10000,
+  "backtest_nsim": 2000,
+  "random_seed": 20261024,
+  "raw_rows": 6760,
+  "candidate_rows": 37205,
+  "outer_rows": 5475,
+  "source_vintage": "single supplied export; historical release dates unavailable",
+  "calibration": "Conditional simulation quantiles only. Prequential calibration uses each historical prediction at its own origin; no 95% coverage claim.",
+  "release_version": "2.0",
+  "selection_objective": "generation_GWh_for_all_components",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.10.8"
+  }
+}

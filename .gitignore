@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+._*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+.env
+.env.*
+generation-forecast/outputs/fit_log.txt

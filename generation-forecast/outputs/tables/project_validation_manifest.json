@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "random": "no new RNG; archived MC used",
+  "inputs": {
+    "data/raw/ELEC-C_20261019-070746.csv": "2bdad46f9a6b7eb07a5b409c1f8e432ecfebcbc35305f9381c1f7995d120174c",
+    "data/inputs/project_register.csv": "3f49cd17a97a17ee8a3a6a9f7392e837f783a02b67ccaa670713d8c7c09272db",
+    "docs/project_validation_protocol.md": "71eac2643f84dc736657a7f81187e280852878ab56963a0ddf6aa0a6e8c937f2",
+    "docs/original-language/project_validation_protocol.md": "6a89deba62cb913bd6df85ffb3b1ee69f8c41ba503248b928fa4177595d88019",
+    "src/project_validation.py": "ba307e9315089bd749decd9cd55836864f911a12b8c285e597ca8e53ce256a83",
+    "src/renewable/models.py": "46be43e8ec87e51a4c8adbc827517552afd150b49cbfe46a746573980fe1a8bc",
+    "src/renewable/data.py": "6fb62953c7d7a4a59970b544faa2cf83c62d0c1ae492d4c58de3b38d54f263d4",
+    "data/inputs/comparison_uncertainty_predictions.csv": "38dba33421b55fcf88f98a3a001fd299bb928b69c037d5116789b42f4c82aa67",
+    "data/inputs/comparison_model_folds.csv": "af1ce991bf046c411df80d962508e02ee81722f3dd175832f2d1f86af511a344"
+  },
+  "outputs": {
+    "outputs/tables/conditional_generation.csv": "a1a0cb2e79cade2662a59f48067eb1a178b1798e990a6b7574a538dc28b45787",
+    "outputs/tables/project_test_folds.csv": "64b520aef17e56f807a3c4e12a975e105ec4a75daf5d422aac4db1227b7b9d82",
+    "outputs/tables/project_test_summary.csv": "57290247a9081e385cb698b6d4b67bba0c6d3557ab5497e1716ad3fae7626f66",
+    "outputs/tables/source_reconciliation.csv": "0cd1eaf57277710c99c986a4488b47ae5c6d3c1e23fdef04b6f9e293cad85375",
+    "outputs/tables/tajikistan_folds.csv": "6adf92e9d4c98579d7480e13597a8dd04b633798241e23142eb5ae8367b55e78",
+    "outputs/tables/tajikistan_summary.csv": "2decd23db9664b23ec98bc176f8c34ae911ba67aba867b441b3e4c3a246877df"
+  }
+}

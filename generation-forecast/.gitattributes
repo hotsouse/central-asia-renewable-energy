@@ -1,0 +1,2 @@
+# Preserve verified CSV, source and protocol bytes through Git checkouts.
+* -text

@@ -1,0 +1,17 @@
+country,method,n,MAE_GWh,RMSE_GWh,bias_GWh,scope
+Kazakhstan,Drift,1,2886.64913,2886.64913,-2886.64913,all_targets
+Kazakhstan,Naive,1,3188.33,3188.33,-3188.33,all_targets
+Kazakhstan,Naive + project,1,3041.601469,3041.601469,-3041.601469,all_targets
+Kazakhstan,Stage 4 MC,1,2255.177967,2255.177967,-2255.177967,all_targets
+Uzbekistan,Drift,5,2203.170182,3016.232411,-2203.170182,all_targets
+Uzbekistan,Naive,5,2180.2,3022.666017,-2180.2,all_targets
+Uzbekistan,Naive + project,5,2106.856398,2942.382941,-2096.173841,all_targets
+Uzbekistan,Stage 4 MC,5,1809.474368,2688.071172,-345.4819297,all_targets
+Kazakhstan,Drift,1,2886.64913,2886.64913,-2886.64913,targets_with_project_increment
+Kazakhstan,Naive,1,3188.33,3188.33,-3188.33,targets_with_project_increment
+Kazakhstan,Naive + project,1,3041.601469,3041.601469,-3041.601469,targets_with_project_increment
+Kazakhstan,Stage 4 MC,1,2255.177967,2255.177967,-2255.177967,targets_with_project_increment
+Uzbekistan,Drift,4,2635.021818,3363.849683,-2635.021818,targets_with_project_increment
+Uzbekistan,Naive,4,2594.3,3369.2797,-2594.3,targets_with_project_increment
+Uzbekistan,Naive + project,4,2502.620498,3279.242306,-2489.267301,targets_with_project_increment
+Uzbekistan,Stage 4 MC,4,2246.736945,3005.203074,-416.7463973,targets_with_project_increment

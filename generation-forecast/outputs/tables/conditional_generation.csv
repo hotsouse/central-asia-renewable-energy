@@ -1,0 +1,6 @@
+case,country,technology,capacity_MW,CF,CF_source,CF_neff,annualised_GWh,scope,source
+Uzbekistan 2030 policy target,Uzbekistan,solar,9500,0.2140779129,own,1.619817942,17815.56391,national target by technology,https://gov.uz/ru/minenergy/news/view/165916
+Uzbekistan 2030 policy target,Uzbekistan,wind,11500,0.3553226278,own,1.020959454,35795.20153,national target by technology,https://gov.uz/ru/minenergy/news/view/165916
+guzar,Uzbekistan,solar,300,0.2140779129,own,1.619817942,562.596755,one project,https://www.adb.org/news/adb-masdar-sign-30-million-deal-boost-solar-energy-bess-capacity-in-uzbekistan
+mirny,Kazakhstan,wind,1000,0.3360695261,own,4.198793483,2943.969049,one project,https://www.gov.kz/org/energo/press/news/details/1195064?lang=ru
+sarysu_masdar,Kazakhstan,wind,1000,0.3360695261,own,4.198793483,2943.969049,one project,https://www.gov.kz/org/energo/press/news/details/1249820?lang=ru

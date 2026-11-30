@@ -1,0 +1,5 @@
+year,comparison,unit,reported,extract,source,interpretation
+2021,Nur Navoi commercial capacity vs national solar,MW,100,3.5,https://documents1.worldbank.org/curated/en/099100424105533434/pdf/BOSIB1bf67304e0ae1b40d15eec36f6d9dd.pdf,project exceeds national extract; coverage or dating discrepancy
+2023,Zarafshan first phase vs national onshore wind,MW,100,0.75,https://gov.uz/oz/minenergy/news/view/39442,reported project exceeds extract; phase/grid and coverage must be reconciled
+2024,reported solar + wind vs extract solar + wind,GWh,4860.5,4754.8,https://gov.uz/oz/minenergy/news/view/39442,nominal comparison; scope match unverified
+2025,reported large solar + wind,GWh,10500,,https://gov.uz/ru/minenergy/news/view/165916,2025 generation missing in project extract; official scope is large plants
