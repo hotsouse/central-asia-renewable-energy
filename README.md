@@ -1,6 +1,6 @@
 # Central Asian renewable energy research
 
-This private research repository organizes computational materials for an assessment of renewable electricity in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan. The research covers the regional energy system and projections through 2050.
+This research repository organizes computational materials for an assessment of renewable electricity in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan. The research covers the regional energy system and projections through 2050.
 
 | Available analysis | Materials |
 | --- | --- |

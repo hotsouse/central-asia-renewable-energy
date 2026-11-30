@@ -10,6 +10,10 @@ The primary input is the International Renewable Energy Agency (IRENA) IRENASTAT
 
 Prepared variables include `ren` and `nonren` (source generation aggregates), `cap_ren` (source renewable capacity), `gen_solar` and `cap_solar` (photovoltaic plus solar thermal), and `gen_wind` and `cap_wind` (onshore plus offshore). `hydro_other` is total renewable generation less solar and wind. `cap_hydro_other` sums the other renewable capacity categories. The `cf_*` fields are implied utilization ratios. [Input and output map](docs/artifacts.md)
 
+## Forecasting workflow
+
+The primary launcher prepares country-year panels, fits and scores candidate models, selects at each historical origin, and simulates generation with explicit capacity and generation cutoffs. Calibration and sensitivity diagnostics run afterward. The [forecasting implementation guide](docs/forecast_methods.md) traces these stages through the code, tables, and figure exports and explains how to reproduce them independently.
+
 ## Run and verify
 
 Use a separate working copy. The checked reference uses macOS 26.6 build 25G72 on arm64, Python 3.12.14 and Accelerate BLAS/LAPACK. `requirements.txt` pins the Python distributions. The [environment specification](docs/reference_environment.json) records the build, native binary hashes, support package versions and runtime settings. A fresh installation of the same package versions may use different binaries. Check their hashes for an exact rerun. The authors retain the reference runtime separately.
