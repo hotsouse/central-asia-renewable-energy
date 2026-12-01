@@ -2,6 +2,10 @@
 
 This repository reproduces the December 2026 computational release for five Central Asian countries. It contains the exact source extract, frozen benchmark inputs, code, tests and reference outputs. Start with `outputs/tables/generation_forecast.csv` for annual forecasts, or `outputs/tables/backtest_results.csv` for historical error summaries.
 
+## Research question and scope
+
+The statistical framework estimates what annual domestic renewable electricity generation could look like if historical capacity and utilization patterns continued under the fitted models. Its companion project scenarios evaluate the consequences of specified project delivery and policy conditions using later national evidence. Both include large hydro and share the same IRENASTAT extract. The statistical release is `primary-2026-12-01-macos-arm64`. [Cross-model comparison](../docs/forecast-comparison.md)
+
 ## Data and preprocessing
 
 The primary input is the International Renewable Energy Agency (IRENA) IRENASTAT electricity statistics extract `data/raw/ELEC-C_20261019-070746.csv`. Its title is *Electricity statistics by Country/area, Technology, Data Type, Grid connection and Year*. The filename encodes 19 October 2026 at 07:07:46. The export supplies no timezone, download log or cell-level publication vintage, so the filename is a snapshot identifier. The file has 6,760 data records, keyed by country/area, technology, data type, grid connection and calendar year. It includes Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan, 26 technology labels and grid category `All`. The panel spans 2000–2025, with reported generation (GWh) through 2024 and capacity (MW) through 2025. [IRENASTAT download and query tool](https://www.irena.org/Data/Downloads/IRENASTAT)
@@ -13,6 +17,12 @@ Prepared variables include `ren` and `nonren` (source generation aggregates), `c
 ## Forecasting workflow
 
 The primary launcher prepares country-year panels, fits and scores candidate models, selects at each historical origin, and simulates generation with explicit capacity and generation cutoffs. Calibration and sensitivity diagnostics run afterward. The [forecasting implementation guide](docs/forecast_methods.md) traces these stages through the code, tables, and figure exports and explains how to reproduce them independently.
+
+### Capacity, simulation and validation
+
+The selector scores rolling-origin generation errors at one-, three-, five- and ten-year horizons. It favours candidates within one paired block standard error of the lowest-error model according to the documented priority order. The simulation models hydro and other renewable generation directly. It projects solar and wind capacity, blends adjacent year-end capacities for commissioning exposure, and multiplies by simulated utilization and calendar-year hours. When eligible local utilization records are insufficient, the code pools observations from the same historical cutoff. The final run uses 10,000 joint paths, models capacity and utilization with physical support, and aggregates energy within each path before calculating quantiles.
+
+Historical validation ends at ten-year horizons. The pointwise 80% and 95% simulation intervals have no established coverage through 2050. Capacity trend, retirement, commissioning and utilization sensitivities diagnose structural dependence. The model does not impose a future demand, transmission, curtailment or investment constraint. The project scenario labels, including High Ambition, impose no bound on the statistical distribution. [Implementation and assumptions](docs/forecast_methods.md) · [Structural sensitivity results](outputs/tables/sensitivity_analysis.csv)
 
 ## Run and verify
 

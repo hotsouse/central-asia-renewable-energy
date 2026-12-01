@@ -1,0 +1,191 @@
+{
+  "reference_id": "project-scenarios-v4.2-2026-12-01",
+  "comparison_release": "CA_RE_2050 v4.1 submission package",
+  "comparison_manifest_sha256": "f72d0a04481fc3dfc6885a0c9468353918b95dca00fc84007bb5781d18ffdd36",
+  "verification": {
+    "command": "python -B src/reproduce.py",
+    "platform": "macOS arm64",
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8"
+    },
+    "independent_clean_runs": 2,
+    "tests_passed_per_run": 28,
+    "all_generated_artifacts_byte_identical_between_clean_runs": true,
+    "comparison_rtol": 1e-12,
+    "comparison_atol": 1e-10,
+    "nominal_generation_max_abs_difference_GWh": 7.275957614183426e-12,
+    "finalization": "Documentation and release metadata only. Numerical inputs, tables and figures match the reviewed candidate.",
+    "reference_rendering": "macOS arm64, pinned Python packages and locally registered Times New Roman font files"
+  },
+  "v4.1_output_comparison": {
+    "data/processed/deployment_rates.csv": "byte-identical",
+    "data/processed/projects.csv": {
+      "changed_or_added_cells": 90,
+      "causes": [
+        "New explicit project accounting field",
+        "Project evidence update",
+        "Rogun operating-capability basis or supporting metadata",
+        "Split Asht/Jayhun row",
+        "v4.1 combined Asht/Jayhun row removed"
+      ]
+    },
+    "data/processed/yields.csv": "byte-identical",
+    "outputs/checks.json": "updated metadata or regenerated graphic",
+    "outputs/figures/Figure_1_RE_2050_three_scenarios.pdf": "updated metadata or regenerated graphic",
+    "outputs/figures/Figure_1_RE_2050_three_scenarios.png": "updated metadata or regenerated graphic",
+    "outputs/figures/Figure_S1_RE_2050_portfolio.pdf": "updated metadata or regenerated graphic",
+    "outputs/figures/Figure_S1_RE_2050_portfolio.png": "updated metadata or regenerated graphic",
+    "outputs/source_policy_check.json": "updated metadata or regenerated graphic",
+    "outputs/tables/FINAL_2050_TWh_by_scenario.csv": {
+      "changed_or_added_cells": 3,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/KZ_2025_capacity_bridge.csv": "byte-identical",
+    "outputs/tables/annual_scenarios.csv": {
+      "changed_or_added_cells": 57,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/capacity_diagnostics.csv": "byte-identical",
+    "outputs/tables/capacity_hindcasts.csv": "byte-identical",
+    "outputs/tables/diagnostic_2050_historical_build_rates.csv": "byte-identical",
+    "outputs/tables/diagnostic_historical_build_rates.csv": {
+      "changed_or_added_cells": 20,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/diagnostic_portfolio_sensitivity.csv": {
+      "changed_or_added_cells": 318,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/history.csv": "byte-identical",
+    "outputs/tables/model_references.csv": "byte-identical",
+    "outputs/tables/portfolio_2030_2040_2050.csv": {
+      "changed_or_added_cells": 2,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/portfolio_annual_comparison.csv": {
+      "changed_or_added_cells": 28,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/project_contributions.csv": {
+      "changed_or_added_cells": 625,
+      "causes": [
+        "Floating-point serialization or summation",
+        "Rogun operating-capability basis or supporting metadata",
+        "Split Asht/Jayhun row",
+        "v4.1 combined Asht/Jayhun row removed"
+      ]
+    },
+    "outputs/tables/scenario_contributions.csv": "byte-identical",
+    "outputs/tables/scenario_sensitivity_envelope.csv": {
+      "changed_or_added_cells": 8,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/sensitivity.csv": {
+      "changed_or_added_cells": 528,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/sensitivity_2030_2040_2050.csv": {
+      "changed_or_added_cells": 51,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/share_crosscheck.csv": "byte-identical",
+    "outputs/tables/source_harmonization.csv": {
+      "changed_or_added_cells": 12,
+      "causes": [
+        "Distributed solar source observation or proxy"
+      ]
+    },
+    "outputs/tables/summary_2030_2040_2050.csv": {
+      "changed_or_added_cells": 6,
+      "causes": [
+        "Floating-point serialization or summation"
+      ]
+    },
+    "outputs/tables/uzbekistan_2030_capacity_bridge.csv": "byte-identical",
+    "outputs/tables/yield_observations.csv": "byte-identical"
+  },
+  "sha256": {
+    ".gitignore": "ef7f67869cf4cb51f24fe60fe831cb416c579b273d0923977fb3f7fe086619c5",
+    "README.md": "e66125a6538c03bb07a4db9b20b763e64f3d127a08d4fb8548f19c1770fda638",
+    "data/evidence/previous_annual_scenarios.csv": "1345dc69a608879c11425d49387b96e940138342217159ec57acbef08c27a144",
+    "data/evidence/source_changes.csv": "07beade2bc77cd184bd6c3f3b99dd99984a827399ddc9ed757ed3e55cbc246be",
+    "data/evidence/sources.csv": "edacbcc5541ad5d42c0861e028ae92bb1c857a0b20875f038431c029487be1fc",
+    "data/inputs/baselines.csv": "18dee6cce388fc1e9c7a04057b3575208f401bbcff625105e9a850a9943b0fac",
+    "data/inputs/config.json": "4fd158d12c76adb485ce75c8e9a1035e754cf842cce4adbccbe4462c4af81636",
+    "data/inputs/design_yield_inputs.csv": "2ceca004a6cc026271e53d0d7f07f8a765652441d56c6b2d1fc86e344af42b50",
+    "data/inputs/project_inputs.csv": "98325354908b96529b34272269740f75c399503ea7ce6547805b4e41a39066dc",
+    "data/inputs/scenario_assumptions.json": "e21eabd42cc271d9c6525ae383c33bb96b3fe2ac8da8a0fce33286b46819cfd4",
+    "data/inputs/uzbekistan_reference_inputs.csv": "466c0166292da1193dd28bdc35a16f4432d9dfb5d14ad374ac9c2bcbabe52cc4",
+    "data/processed/deployment_rates.csv": "65bfc83890688b9833ae291ea985d7a4a493c4426f246296417f72ffa6a0d4d7",
+    "data/processed/projects.csv": "535f37a3c0ad74151c1bafcf6f028bfbb101b44107a85d4e9bee7e1102d7ffda",
+    "data/processed/yields.csv": "798ce8521ea4846aab5fe89dedc111b15aadee332af7c2789aa8808413be990c",
+    "data/raw/ELEC-C_20261019-070746.csv": "2bdad46f9a6b7eb07a5b409c1f8e432ecfebcbc35305f9381c1f7995d120174c",
+    "data/raw/IRENA_RE_share_2000_2025_2026upload.csv": "613fa04b84aaa812d2c4162008d3c2ec639d0268f04d3228c3a886fae3ba3995",
+    "docs/scenario_methods.md": "b0fd0e2f6e48515ff71687197f2006772f6b32c464296e17b93f7fb1872b4170",
+    "outputs/checks.json": "afc5331742700ed9f423b0bdb8a863035b9e1f5289538fb4a3ad2b2c300d5cda",
+    "outputs/figures/Figure_1_RE_2050_three_scenarios.pdf": "01132d9fcbbfa92a1d18b021842be8077fb98f3020cd96569c974ca4778e33d5",
+    "outputs/figures/Figure_1_RE_2050_three_scenarios.png": "f6c41df1b53e03241c2df9ac31811b15eaa885802a4fe53bc0e18eafb4ce4270",
+    "outputs/figures/Figure_S1_RE_2050_portfolio.pdf": "c6aefc3e32db043c8c7279188b9687cdaa3caf42fd9a2c0f10f948cfacbc264c",
+    "outputs/figures/Figure_S1_RE_2050_portfolio.png": "fb2b66d1fa1de3014a18789f6dde529e010be21bd5430c54bfcdd58e70da9611",
+    "outputs/source_policy_check.json": "7ac0cc473e6c2564366eccef2ffe1cb8341816764de1c5c74fa424b9210e6c38",
+    "outputs/tables/FINAL_2050_TWh_by_scenario.csv": "a0dd8805fc69f41bb7a591f821650961b72ce32b3624b6a18e60cab1a74d58f1",
+    "outputs/tables/KZ_2025_capacity_bridge.csv": "4c5ed86f7467be25ca4c72a01ae7f3165e7b1760609891bbbe26ca35379b53aa",
+    "outputs/tables/annual_scenarios.csv": "1fa840294264cca83252c1467498b40a9fc4e0dbde60e585fbc99d98a18de182",
+    "outputs/tables/capacity_diagnostics.csv": "292143c684747a5a91d9126539de2f4306196baa9fc1c405a6f71e3ab9048684",
+    "outputs/tables/capacity_hindcasts.csv": "2110951468ae51ed305d15535abab65fd11cc0bdf5475d2128654aeef99c998d",
+    "outputs/tables/diagnostic_2050_historical_build_rates.csv": "6fa129521576e670421f25607c9d1ee015d844a3001c9d262a98e0844a62f708",
+    "outputs/tables/diagnostic_historical_build_rates.csv": "e1f18a696ed9cd7225631c3f9108663c2c4b9847e628a6dec92631f499834ab9",
+    "outputs/tables/diagnostic_portfolio_sensitivity.csv": "3afac73cb4b7d8122ade7679ab1ff286f4818c7a3ec56d9522e1b3f31c100781",
+    "outputs/tables/history.csv": "d3aa7deac094624c0d5a740a86b3b76019fe806c09001ef3184f1128ddc81498",
+    "outputs/tables/model_references.csv": "421226806bbd4e0e6d6dce8825659da9d0e0b60469ba1933772803b0c5352bf5",
+    "outputs/tables/portfolio_2030_2040_2050.csv": "c2b3d9f4fb967e0a5d0eb4c31062d5dba0cedd7e6508370d94dc01c47b884eea",
+    "outputs/tables/portfolio_annual_comparison.csv": "6b779b540137ea3e0a4dbadc4ca301ffaf55504269db9e0ba17048feb91c0c98",
+    "outputs/tables/project_contributions.csv": "1cff98d2cadd893b7684729783d4fd30a25bd16681357f859a39c5088d21719e",
+    "outputs/tables/scenario_contributions.csv": "ec9a9b6d01a72d0f96a6c54a76e379c9b7a576230042267525bfe175c2a8ed39",
+    "outputs/tables/scenario_sensitivity_envelope.csv": "f8e53bf22b6b4ac21e3552cee1ead9ff495e39972e1cdc4dbe99973ae91179ff",
+    "outputs/tables/sensitivity.csv": "81481c2ade0b5919bad1caed7532632319fe983c9258b52683cb89ddca767977",
+    "outputs/tables/sensitivity_2030_2040_2050.csv": "ac3b21bc837c41e741816b29e96ce12978af60e6e0449569daaa3c07be032d6c",
+    "outputs/tables/share_crosscheck.csv": "02ba8d8e705e84322d099b3412c9aa610815457ec9c15c43547058a700823a06",
+    "outputs/tables/source_harmonization.csv": "0826074aa13748bb2fed833fee4878f9f9e38a60970484b5ceb66593a16d43ba",
+    "outputs/tables/summary_2030_2040_2050.csv": "d6938596a3a22878198bc35c010b74411c5db3df7d0fe5a939b0195a25c0a111",
+    "outputs/tables/uzbekistan_2030_capacity_bridge.csv": "37af3eb402d4add4016d5ff23099156f829218727d3e791b29ffcd63fa1a5318",
+    "outputs/tables/yield_observations.csv": "d6bc0715858e6b5d366d45e7f2d6181c4616f4a6363f6559e0eeb79a8b090f94",
+    "requirements.txt": "4a3b8f655b2cbaa5e7a06fea1584c7553e94ef3ff58161798cb4c120fd627c3a",
+    "src/build.py": "d0c871fafef1b2aaa69fa2631158ded2e6e9b0b1694d77ec9153fdc592a5f76c",
+    "src/derive_projects.py": "96c0e1b60b5e99be46043cbf81259843377ba631ca079bd817e21f48b415a7ee",
+    "src/derive_yields.py": "daa2519a1f58e8d32d96bae725335676d1df869ba74ff797bf574eec47303b69",
+    "src/figure_style.py": "2b6d053c586cd6f9fd262819c79b7c85c0b5589a8990e0fb9db3e6a10acd785a",
+    "src/model.py": "fda8ec3a00ecd8d433ff69f785dfcc43a2c85e9ded4ddb36da26c80886782cb4",
+    "src/report_outputs.py": "1071ba6bcbbc07b28bbac698b5b454aba67375b05641e1f0f684fc1151818093",
+    "src/reproduce.py": "4761bb8b9413585f177e9c9dda984bdb06f971f5002a4098b849794ad39fc5a3",
+    "src/scenario_report.py": "08e074883a74f8694b5832efe6ccb9e28e7ca7dd023cc027ab93a2a9db60c1a5",
+    "src/scenario_sensitivity.py": "756ff5ca8d00a916989e460554f6127cf925edf56624663433f75e19daca43fb",
+    "src/scenarios.py": "8bd3cb61f33eb592b4c705acb561320004ad1907285f0922f330e4cf12954308",
+    "src/source_policy.py": "aeb0227a3c6cd585650db147efc3e87803bb364de65e4608b2f8448477c292f9",
+    "tests/test_model.py": "a10e72ef56587bb5751282a28baea78d02a0e6563d7dfb7870141858c884fcf2",
+    "tests/test_scenarios.py": "02bfafe9d81bb9bc0e749d6612e6db380b23adda329c6d1b260e99b0ef8e289e"
+  },
+  "candidate_reference_id": "project-scenarios-v4.2-candidate-2026-12-01",
+  "candidate_commit": "8c72688cdbadc21a2ad8cf613a06f5fdbd98325d"
+}
