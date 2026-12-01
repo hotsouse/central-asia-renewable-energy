@@ -20,3 +20,8 @@ The manifests identify the reference environments and record artifact hashes. IR
 ## Levelized cost of electricity
 
 The LCOE module (release `lcoe-analysis-v1.0.0`) compares illustrative utility-scale solar PV and onshore wind projects using global cost and performance inputs for newly commissioned projects in 2024 and standardized financing assumptions. It provides plant-level economic context for the Central Asian study. The statistical forecast and project scenarios run independently of these calculations and do not use LCOE to determine generation or installed capacity. [LCOE analysis](lcoe-analysis/README.md) · [Methodology](lcoe-analysis/docs/lcoe_methods.md) · [Reference manifest](lcoe-analysis/docs/reference_run.json)
+
+
+## Historical renewable capacity composition
+
+The capacity composition module documents reported on-grid hydropower, solar photovoltaic and onshore wind capacity in four Central Asian countries in 2025. It uses a separate IRENASTAT export from 8 September 2026. [Capacity composition module](capacity-structure-2025/README.md)
