@@ -1,6 +1,6 @@
 # Central Asian renewable electricity research
 
-This repository provides two analyses of annual renewable electricity generation, including large hydropower, in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan. The frameworks are independent and complementary. One extrapolates historical patterns under fitted models. The other estimates generation under specified project and policy conditions. Neither uses the other’s outputs, and their estimates need not converge.
+Two modules in this repository analyse annual renewable electricity generation, including large hydropower, in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan. The frameworks are independent and complementary. One extrapolates historical patterns under fitted models. The other estimates generation under specified project and policy conditions. Neither uses the other’s outputs, and their estimates need not converge.
 
 | Aspect | Statistical generation forecast | Project scenarios |
 | --- | --- | --- |
@@ -16,3 +16,7 @@ This repository provides two analyses of annual renewable electricity generation
 Start with the module READMEs for data provenance, methods and reproduction instructions. The consolidated comparison reports all five countries at the 2030, 2040 and 2050 milestones. [Generation forecast README](generation-forecast/README.md) · [Project scenarios README](project-scenarios/README.md) · [Forecast comparison](docs/forecast-comparison.md)
 
 The manifests identify the reference environments and record artifact hashes. IRENASTAT attribution and applicable redistribution terms are documented in the module READMEs. [Statistical reference manifest](generation-forecast/docs/reference_run.json) · [Scenario reference manifest](project-scenarios/docs/reference_run.json)
+
+## Levelized cost of electricity
+
+The LCOE module (release `lcoe-analysis-v1.0.0`) compares illustrative utility-scale solar PV and onshore wind projects using global cost and performance inputs for newly commissioned projects in 2024 and standardized financing assumptions. It provides plant-level economic context for the Central Asian study. The statistical forecast and project scenarios run independently of these calculations and do not use LCOE to determine generation or installed capacity. [LCOE analysis](lcoe-analysis/README.md) · [Methodology](lcoe-analysis/docs/lcoe_methods.md) · [Reference manifest](lcoe-analysis/docs/reference_run.json)
