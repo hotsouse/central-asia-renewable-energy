@@ -1,0 +1,18 @@
+{
+  "__pycache__/analyze_renewables.cpython-313.pyc": "c2a2cc1f2199f9c12e1a3d8cc1ff5fa52716cdaf38ad62d97f5643b3221643c9",
+  "analysis_output/01_dynamics_1990_2023.png": "eaec6e3f808e29cd62010fa3a0385e013df24fa88751c27ec3f3dc5876ed55d7",
+  "analysis_output/02_comparison_2023.png": "d08e5e47aa554c6563f6f8908b9ad0df1c8078da21011ad76bec48ade2dbfc62",
+  "analysis_output/02_comparison_2023_v2.pdf": "0d5f48dbe43d8ef40c05e35179d62f0740517027bc3d3a69f8668d2568a22174",
+  "analysis_output/02_comparison_2023_v2.png": "1efe14e986225c81675aadba84b59cadfeb40076208c752ae464d2f23636dffd",
+  "analysis_output/03_change_1990_2023.png": "dd6f219643d631d1987fe69358f546ed20f66ebc766d46359305ec84addfcecc",
+  "analysis_output/cleaned_data.csv": "7f12fc5f49df036512b02d0374553518d3efbf7a8f17364bef246096cb7f12a6",
+  "analysis_output/country_summary.csv": "608a307d14c439f8c2534433fcedf85cd0356396e35457ad2c8d99ba1f1cd021",
+  "analysis_output/png_versions/02_comparison_2023_v2_font30.png": "e60d324fffa0077f3831360ad55ade7d01c52e4aa6c9e73cba402089bd816c42",
+  "analyze_renewables.py": "f44070d76b618d5b2c3aeb4cf6c8f771c7d96de549eca964d8e4163a9933638c",
+  "data/series-EG_FEC_RNEW-398.csv": "80589380b5d394c88706db74f08557aa656ef735fbfa2727c375cc00f3cbf390",
+  "data/series-EG_FEC_RNEW-417.csv": "9722cb1d960638f5714d65e5510b75b0f537bea73118325569a086c17ddc4c76",
+  "data/series-EG_FEC_RNEW-762.csv": "8459be694bab4763bba4a9567177549cda26168330263e1bc4c1b809e26f50d2",
+  "data/series-EG_FEC_RNEW-860 (1).csv": "e441f501f0a0c73491e5f4318e58bb066c85288a52659f3af12b05fe35e6dd89",
+  "data/series-EG_FEC_RNEW-860.csv": "e441f501f0a0c73491e5f4318e58bb066c85288a52659f3af12b05fe35e6dd89",
+  "README.md": "4277500a00e534407b255331a5319ff1b41c99d1cc7d8b2ba8825d53aafe40f4"
+}

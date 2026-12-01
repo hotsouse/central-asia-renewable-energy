@@ -25,3 +25,7 @@ The LCOE module (release `lcoe-analysis-v1.0.0`) compares illustrative utility-s
 ## Historical renewable capacity composition
 
 The capacity composition module documents reported on-grid hydropower, solar photovoltaic and onshore wind capacity in four Central Asian countries in 2025. It uses a separate IRENASTAT export from 8 September 2026. [Capacity composition module](capacity-structure-2025/README.md)
+
+## Renewable share of total final energy consumption
+
+The independent [renewable energy consumption module](renewable-energy-consumption/README.md) preserves the original SDG 7.2.1 analysis for Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan over 1990-2023. It includes verified UNSD indicator extracts sourced to IEA (2025), reproducible figures and automated integrity checks. This indicator covers total final energy consumption rather than electricity generation.

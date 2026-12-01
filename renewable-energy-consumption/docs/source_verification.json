@@ -1,0 +1,56 @@
+{
+  "verification_date": "2026-12-01",
+  "original_extraction_date": null,
+  "countries": {
+    "398": {
+      "url": "https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=EG_FEC_RNEW&areaCode=398&pageSize=100",
+      "response_sha256": "b0d7e7d1e998ed20b3ad1efcf554a22caf249bd31906900cf2051956fce19f1d",
+      "observations": 34,
+      "years": [
+        1990,
+        2023
+      ],
+      "all_archived_values_and_attributions_match": true
+    },
+    "417": {
+      "url": "https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=EG_FEC_RNEW&areaCode=417&pageSize=100",
+      "response_sha256": "ac1682ace912434a1c8455c4f14a7708fd20f97a62a40122efd8e72f74317a46",
+      "observations": 34,
+      "years": [
+        1990,
+        2023
+      ],
+      "all_archived_values_and_attributions_match": true
+    },
+    "762": {
+      "url": "https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=EG_FEC_RNEW&areaCode=762&pageSize=100",
+      "response_sha256": "c92da7d56ee226f1922b8ca92e008182b89ec437657a91d4d573c074a3ab6e0e",
+      "observations": 34,
+      "years": [
+        1990,
+        2023
+      ],
+      "all_archived_values_and_attributions_match": true
+    },
+    "860": {
+      "url": "https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=EG_FEC_RNEW&areaCode=860&pageSize=100",
+      "response_sha256": "478adccbb609469823de603ffc1b4a97806d43bba3428f514fdf4a92ce343cd9",
+      "observations": 34,
+      "years": [
+        1990,
+        2023
+      ],
+      "all_archived_values_and_attributions_match": true
+    },
+    "795": {
+      "url": "https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=EG_FEC_RNEW&areaCode=795&pageSize=100",
+      "response_sha256": "2fa454ce41eb6f19208f02136c72a1b964ac70bdfbf6f6ff0febae6f07364c32",
+      "observations": 34,
+      "years": [
+        1990,
+        2023
+      ],
+      "interpretation": "Data exist for Turkmenistan; original archive has no Turkmenistan file and no documented exclusion rationale."
+    }
+  }
+}
