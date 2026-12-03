@@ -24,6 +24,20 @@ The selector scores rolling-origin generation errors at one-, three-, five- and 
 
 Historical validation ends at ten-year horizons. The pointwise 80% and 95% simulation intervals have no established coverage through 2050. Capacity trend, retirement, commissioning and utilization sensitivities diagnose structural dependence. The model does not impose a future demand, transmission, curtailment or investment constraint. The project scenario labels, including High Ambition, impose no bound on the statistical distribution. [Implementation and assumptions](docs/forecast_methods.md) · [Structural sensitivity results](outputs/tables/sensitivity_analysis.csv)
 
+## Publication reference
+
+The publication reference is `primary-2026-12-01-macos-arm64`. The candidate bank contains 37,205 forecasts. The final run uses 10,000 simulation paths and 2,000 per outer origin, with base seed `20261024`. The following one-year outer rolling-origin RMSE values for total renewable generation are rounded to one decimal from the reference CSV. [Run manifest](outputs/tables/run_manifest.json) · [Backtest results](outputs/tables/backtest_results.csv) · [Fit notes](docs/fit_notes.md)
+
+| Country | Selected RMSE (GWh) | Naive RMSE (GWh) |
+| --- | ---: | ---: |
+| Kazakhstan | 1,586.2 | 1,296.8 |
+| Kyrgyzstan | 1,208.2 | 1,135.0 |
+| Tajikistan | 587.0 | 606.6 |
+| Turkmenistan | 0.1 | 0.1 |
+| Uzbekistan | 1,870.4 | 1,773.0 |
+
+The forecast figures use the same saved annual forecast and prepared history. [Annual forecast](outputs/tables/generation_forecast.csv) · [Component figure](outputs/figures/figure_3.pdf) · [Total-generation figure](outputs/figures/figure_s1.pdf)
+
 ## Run and verify
 
 Use a separate working copy. The checked reference uses macOS 26.6 build 25G72 on arm64, Python 3.12.14 and Accelerate BLAS/LAPACK. `requirements.txt` pins the Python distributions. The [environment specification](docs/reference_environment.json) records the build, native binary hashes, support package versions and runtime settings. A fresh installation of the same package versions may use different binaries. Check their hashes for an exact rerun. The authors retain the reference runtime separately.
