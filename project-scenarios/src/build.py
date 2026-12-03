@@ -6,10 +6,10 @@ import matplotlib
 matplotlib.use('Agg')
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'))
-from model import load,calculate
+from model import electricity_input, load,calculate
 T=ROOT/'outputs/tables';F=ROOT/'outputs/figures';T.mkdir(parents=True,exist_ok=True);F.mkdir(parents=True,exist_ok=True)
 config=json.loads((ROOT/'data/inputs/config.json').read_text())
-raw=pd.read_csv(ROOT/'data/raw/ELEC-C_20261019-070746.csv',skiprows=2,na_values='..')
+raw=pd.read_csv(electricity_input(ROOT),skiprows=2,na_values='..')
 keys=['Country/area','Technology','Data Type','Grid connection','Year']
 if raw.duplicated(keys).any():raise ValueError('Duplicate IRENA keys')
 if not raw['Grid connection'].eq('All').all():raise ValueError('Grid coverage mismatch')
@@ -127,5 +127,5 @@ scenario_stress_rows=run_sensitivity(ROOT,config,base,proj,rates,yields,paths,sc
 # Runtime identities use explicit exceptions, not assertions that disappear under -O.
 if len(main)!=len(base)*(config['projection_end']-config['projection_start']+1)*3 or main.duplicated(['country','year','scenario']).any():raise ValueError('Coverage failure')
 if not np.allclose(main.loc[main.generation_GWh.notna(),'generation_GWh'],main.loc[main.generation_GWh.notna(),['reference_GWh','named_project_GWh','unnamed_programme_GWh']].sum(axis=1)):raise ValueError('Energy identity failure')
-(ROOT/'outputs/checks.json').write_text(json.dumps({'version':config['version'],'main_rows':len(paths),'diagnostic_rows':len(main),'stress_rows':scenario_stress_rows,'diagnostic_stress_rows':len(stress),'source_policy':source_check,'project_components':int(proj.included.sum()),'reference_years':base.set_index('country').reference_year.to_dict(),'raw_sha256':hashlib.sha256((ROOT/'data/raw/ELEC-C_20261019-070746.csv').read_bytes()).hexdigest(),'purpose':'conditional documented project scenario; historical benchmarks only where rates estimable, otherwise NA; not probability forecasts'},indent=2))
+(ROOT/'outputs/checks.json').write_text(json.dumps({'version':config['version'],'main_rows':len(paths),'diagnostic_rows':len(main),'stress_rows':scenario_stress_rows,'diagnostic_stress_rows':len(stress),'source_policy':source_check,'project_components':int(proj.included.sum()),'reference_years':base.set_index('country').reference_year.to_dict(),'raw_sha256':hashlib.sha256((electricity_input(ROOT)).read_bytes()).hexdigest(),'purpose':'conditional documented project scenario; historical benchmarks only where rates estimable, otherwise NA; not probability forecasts'},indent=2))
 print(paths[paths.year.eq(2050)][['country','scenario','generation_GWh']].to_string(index=False))

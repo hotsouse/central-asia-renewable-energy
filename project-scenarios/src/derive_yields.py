@@ -2,9 +2,10 @@
 from pathlib import Path
 import calendar,json
 import pandas as pd
+from model import electricity_input
 ROOT=Path(__file__).resolve().parents[1]
 def derive():
- c=json.loads((ROOT/'data/inputs/config.json').read_text());raw=pd.read_csv(ROOT/'data/raw/ELEC-C_20261019-070746.csv',skiprows=2,na_values='..');raw['Electricity statistics']=pd.to_numeric(raw['Electricity statistics'])
+ c=json.loads((ROOT/'data/inputs/config.json').read_text());raw=pd.read_csv(electricity_input(ROOT),skiprows=2,na_values='..');raw['Electricity statistics']=pd.to_numeric(raw['Electricity statistics'])
  obs=[];result={}
  for tech,label in [('solar','Solar photovoltaic'),('wind','Onshore wind energy')]:
   a=raw[raw['Country/area'].eq('Kazakhstan')&raw.Technology.eq(label)]

@@ -38,7 +38,6 @@
     "outputs/figures/Figure_1_RE_2050_three_scenarios.png": "updated metadata or regenerated graphic",
     "outputs/figures/Figure_S1_RE_2050_portfolio.pdf": "updated metadata or regenerated graphic",
     "outputs/figures/Figure_S1_RE_2050_portfolio.png": "updated metadata or regenerated graphic",
-    "outputs/source_policy_check.json": "updated metadata or regenerated graphic",
     "outputs/tables/FINAL_2050_TWh_by_scenario.csv": {
       "changed_or_added_cells": 3,
       "causes": [
@@ -126,10 +125,9 @@
     "outputs/tables/yield_observations.csv": "byte-identical"
   },
   "sha256": {
-    ".gitignore": "ef7f67869cf4cb51f24fe60fe831cb416c579b273d0923977fb3f7fe086619c5",
-    "README.md": "e66125a6538c03bb07a4db9b20b763e64f3d127a08d4fb8548f19c1770fda638",
+    ".gitignore": "00f97ebade01aa6801d4cfca36ce96b032fe59aa06e3e0c4600f014c385473fb",
+    "README.md": "54c2b13c31abb312cf839ba2170fac1daa87b594fb2bed829a2075e22925a447",
     "data/evidence/previous_annual_scenarios.csv": "1345dc69a608879c11425d49387b96e940138342217159ec57acbef08c27a144",
-    "data/evidence/source_changes.csv": "07beade2bc77cd184bd6c3f3b99dd99984a827399ddc9ed757ed3e55cbc246be",
     "data/evidence/sources.csv": "edacbcc5541ad5d42c0861e028ae92bb1c857a0b20875f038431c029487be1fc",
     "data/inputs/baselines.csv": "18dee6cce388fc1e9c7a04057b3575208f401bbcff625105e9a850a9943b0fac",
     "data/inputs/config.json": "4fd158d12c76adb485ce75c8e9a1035e754cf842cce4adbccbe4462c4af81636",
@@ -140,15 +138,13 @@
     "data/processed/deployment_rates.csv": "65bfc83890688b9833ae291ea985d7a4a493c4426f246296417f72ffa6a0d4d7",
     "data/processed/projects.csv": "535f37a3c0ad74151c1bafcf6f028bfbb101b44107a85d4e9bee7e1102d7ffda",
     "data/processed/yields.csv": "798ce8521ea4846aab5fe89dedc111b15aadee332af7c2789aa8808413be990c",
-    "data/raw/ELEC-C_20261019-070746.csv": "2bdad46f9a6b7eb07a5b409c1f8e432ecfebcbc35305f9381c1f7995d120174c",
     "data/raw/IRENA_RE_share_2000_2025_2026upload.csv": "613fa04b84aaa812d2c4162008d3c2ec639d0268f04d3228c3a886fae3ba3995",
-    "docs/scenario_methods.md": "b0fd0e2f6e48515ff71687197f2006772f6b32c464296e17b93f7fb1872b4170",
+    "docs/scenario_methods.md": "ca4fa5a4661298e88b1e553b3999d497eeb879264f7cb034a614d919a4ad198d",
     "outputs/checks.json": "afc5331742700ed9f423b0bdb8a863035b9e1f5289538fb4a3ad2b2c300d5cda",
     "outputs/figures/Figure_1_RE_2050_three_scenarios.pdf": "01132d9fcbbfa92a1d18b021842be8077fb98f3020cd96569c974ca4778e33d5",
     "outputs/figures/Figure_1_RE_2050_three_scenarios.png": "f6c41df1b53e03241c2df9ac31811b15eaa885802a4fe53bc0e18eafb4ce4270",
     "outputs/figures/Figure_S1_RE_2050_portfolio.pdf": "c6aefc3e32db043c8c7279188b9687cdaa3caf42fd9a2c0f10f948cfacbc264c",
     "outputs/figures/Figure_S1_RE_2050_portfolio.png": "fb2b66d1fa1de3014a18789f6dde529e010be21bd5430c54bfcdd58e70da9611",
-    "outputs/source_policy_check.json": "7ac0cc473e6c2564366eccef2ffe1cb8341816764de1c5c74fa424b9210e6c38",
     "outputs/tables/FINAL_2050_TWh_by_scenario.csv": "a0dd8805fc69f41bb7a591f821650961b72ce32b3624b6a18e60cab1a74d58f1",
     "outputs/tables/KZ_2025_capacity_bridge.csv": "4c5ed86f7467be25ca4c72a01ae7f3165e7b1760609891bbbe26ca35379b53aa",
     "outputs/tables/annual_scenarios.csv": "1fa840294264cca83252c1467498b40a9fc4e0dbde60e585fbc99d98a18de182",
@@ -172,20 +168,24 @@
     "outputs/tables/uzbekistan_2030_capacity_bridge.csv": "37af3eb402d4add4016d5ff23099156f829218727d3e791b29ffcd63fa1a5318",
     "outputs/tables/yield_observations.csv": "d6bc0715858e6b5d366d45e7f2d6181c4616f4a6363f6559e0eeb79a8b090f94",
     "requirements.txt": "4a3b8f655b2cbaa5e7a06fea1584c7553e94ef3ff58161798cb4c120fd627c3a",
-    "src/build.py": "d0c871fafef1b2aaa69fa2631158ded2e6e9b0b1694d77ec9153fdc592a5f76c",
-    "src/derive_projects.py": "96c0e1b60b5e99be46043cbf81259843377ba631ca079bd817e21f48b415a7ee",
-    "src/derive_yields.py": "daa2519a1f58e8d32d96bae725335676d1df869ba74ff797bf574eec47303b69",
+    "src/build.py": "2c7d8c95ef4d9a044f2e06bf761a7a85afd863904ebb812be661f2de947c6a73",
+    "src/derive_projects.py": "9ec07125c6d775219780dd901aaf5ac5bb8e4762a4c6810c711166d3c4c6368b",
+    "src/derive_yields.py": "1b4532afee61a0c35a5f1d7640a705af4854494423668477019a06f3b3430bc9",
     "src/figure_style.py": "2b6d053c586cd6f9fd262819c79b7c85c0b5589a8990e0fb9db3e6a10acd785a",
-    "src/model.py": "fda8ec3a00ecd8d433ff69f785dfcc43a2c85e9ded4ddb36da26c80886782cb4",
-    "src/report_outputs.py": "1071ba6bcbbc07b28bbac698b5b454aba67375b05641e1f0f684fc1151818093",
+    "src/model.py": "4266e47cbe540571cc6add21d6dc047b39799fda6d5b0db292d0a2132fdf5ae1",
+    "src/report_outputs.py": "602216f555a5d58440de96f2f3e50c64ff8ef53ede2ab0a8bab04505c3b672e0",
     "src/reproduce.py": "4761bb8b9413585f177e9c9dda984bdb06f971f5002a4098b849794ad39fc5a3",
     "src/scenario_report.py": "08e074883a74f8694b5832efe6ccb9e28e7ca7dd023cc027ab93a2a9db60c1a5",
     "src/scenario_sensitivity.py": "756ff5ca8d00a916989e460554f6127cf925edf56624663433f75e19daca43fb",
     "src/scenarios.py": "8bd3cb61f33eb592b4c705acb561320004ad1907285f0922f330e4cf12954308",
     "src/source_policy.py": "aeb0227a3c6cd585650db147efc3e87803bb364de65e4608b2f8448477c292f9",
-    "tests/test_model.py": "a10e72ef56587bb5751282a28baea78d02a0e6563d7dfb7870141858c884fcf2",
-    "tests/test_scenarios.py": "02bfafe9d81bb9bc0e749d6612e6db380b23adda329c6d1b260e99b0ef8e289e"
+    "tests/test_model.py": "5b2993d11106c099ac0a0a6e423a970b3272bf6c908f7880e9a33234e9713870",
+    "tests/test_scenarios.py": "381c56abc22e536d05eabf556d89164f27ef496cae6d12860affcb5da17379fc"
   },
   "candidate_reference_id": "project-scenarios-v4.2-candidate-2026-12-01",
-  "candidate_commit": "8c72688cdbadc21a2ad8cf613a06f5fdbd98325d"
+  "candidate_commit": "8c72688cdbadc21a2ad8cf613a06f5fdbd98325d",
+  "shared_input": {
+    "path": "../generation-forecast/data/raw/ELEC-C_20261019-070746.csv",
+    "sha256": "2bdad46f9a6b7eb07a5b409c1f8e432ecfebcbc35305f9381c1f7995d120174c"
+  }
 }

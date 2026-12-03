@@ -6,3 +6,4 @@ __pycache__/
 .idea/
 .vscode/
 outputs/fit_log.txt
+/outputs/tables/release_checklist.csv

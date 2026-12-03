@@ -5,6 +5,15 @@ import numpy as np
 import pandas as pd
 
 
+def electricity_input(root):
+    """Resolve the frozen IRENASTAT extract in a module or repository copy."""
+    relative = Path("data/raw/ELEC-C_20261019-070746.csv")
+    local = root / relative
+    if local.is_file():
+        return local
+    return root.parent / "generation-forecast" / relative
+
+
 def load(root):
  root=Path(root)
  config=json.loads((root/'data/inputs/config.json').read_text())

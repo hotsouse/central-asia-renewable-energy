@@ -6,7 +6,7 @@ from matplotlib.ticker import StrMethodFormatter
 from matplotlib.lines import Line2D
 from figure_style import configure_figures
 from matplotlib.patches import Patch
-from model import calculate
+from model import electricity_input, calculate
 
 PORTFOLIO = 'P_documented_portfolio'
 COLORS = dict(zip(['Kazakhstan', 'Kyrgyzstan', 'Tajikistan', 'Turkmenistan', 'Uzbekistan'],
@@ -15,7 +15,7 @@ KEY = ['country', 'year']
 
 
 def write_share_check(root, tables):
-    raw = pd.read_csv(root / 'data/raw/ELEC-C_20261019-070746.csv', skiprows=2, na_values='..')
+    raw = pd.read_csv(electricity_input(root), skiprows=2, na_values='..')
     shares = pd.read_csv(root / 'data/raw/IRENA_RE_share_2000_2025_2026upload.csv', skiprows=2,
                          na_values='..')
     shares.columns = ['country', 'indicator', 'year', 'reported_percent']

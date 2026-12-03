@@ -4,13 +4,13 @@ import sys,unittest
 import numpy as np
 import pandas as pd
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src'))
-from model import load,calculate
+from model import electricity_input, load,calculate
 from source_policy import validate,validate_source_table
 class Accounting(unittest.TestCase):
  def setUp(self):self.c,self.b,self.p,self.r,self.y=load(ROOT)
  def calc(self,**kw):return calculate(self.c,self.b,self.p,self.r,self.y,**kw)
  def test_coverage_and_identity(self):
-  raw=pd.read_csv(ROOT/'data/raw/ELEC-C_20261019-070746.csv',skiprows=2,na_values='..');hist=raw[raw.Technology.eq('Total Renewable')&raw['Data Type'].eq('Electricity Generation (GWh)')];self.assertEqual(hist[hist.Year.le(2024)]['Electricity statistics'].notna().sum(),125);self.assertTrue(hist[hist.Year.eq(2025)]['Electricity statistics'].isna().all());
+  raw=pd.read_csv(electricity_input(ROOT),skiprows=2,na_values='..');hist=raw[raw.Technology.eq('Total Renewable')&raw['Data Type'].eq('Electricity Generation (GWh)')];self.assertEqual(hist[hist.Year.le(2024)]['Electricity statistics'].notna().sum(),125);self.assertTrue(hist[hist.Year.eq(2025)]['Electricity statistics'].isna().all());
   d,_=self.calc();self.assertEqual(len(d),125);self.assertFalse(d.duplicated(['country','year']).any());np.testing.assert_allclose(d.generation_GWh,d.reference_GWh+d.named_project_GWh+d.unnamed_programme_GWh)
  def test_unestimable_rates_are_missing_not_zero(self):
   a,_=self.calc(window='long');b,_=self.calc(window='recent')

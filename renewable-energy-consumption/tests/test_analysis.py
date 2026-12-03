@@ -19,7 +19,7 @@ def data():
     return analysis.load_data()
 
 def test_frozen_sources():
-    manifest = json.loads((ROOT / "docs/original_artifacts.json").read_text())
+    manifest = json.loads((ROOT / "docs/reference_run.json").read_text())["sha256"]
     for p in (ROOT / "data").glob("*.csv"):
         assert hashlib.sha256(p.read_bytes()).hexdigest() == manifest["data/" + p.name]
 

@@ -1,9 +1,10 @@
 """2025 Kazakhstan capacity maturation is derived from the unchanged IRENA export."""
 from pathlib import Path
 import pandas as pd
+from model import electricity_input
 ROOT=Path(__file__).resolve().parents[1]
 def derive():
- p=pd.read_csv(ROOT/'data/inputs/project_inputs.csv');raw=pd.read_csv(ROOT/'data/raw/ELEC-C_20261019-070746.csv',skiprows=2,na_values='..');bridge=[]
+ p=pd.read_csv(ROOT/'data/inputs/project_inputs.csv');raw=pd.read_csv(electricity_input(ROOT),skiprows=2,na_values='..');bridge=[]
  for technology,label in [('solar','Solar photovoltaic'),('wind','Onshore wind energy'),('hydro','Renewable hydropower')]:
   z=raw[raw['Country/area'].eq('Kazakhstan')&raw.Technology.eq(label)&raw['Data Type'].eq('Electrical Installed Capacity (MW)')].set_index('Year')['Electricity statistics']
   before,after=float(z.loc[2024]),float(z.loc[2025]);increment=after-before

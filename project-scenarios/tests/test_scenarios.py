@@ -8,6 +8,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
+from model import electricity_input
 from scenarios import SCENARIOS, validate_paths
 
 
@@ -97,7 +98,7 @@ class ScenarioChecks(unittest.TestCase):
         hydro = profile.query('country == "Tajikistan" and year == 2050 and technology == "hydro"')
         ref = pd.read_csv(ROOT / 'outputs/tables/model_references.csv').set_index('country')
         hydro_gwh = ref.loc['Tajikistan', 'hydro_reference_GWh'] + hydro.generation_GWh.sum()
-        raw = pd.read_csv(ROOT / 'data/raw/ELEC-C_20261019-070746.csv', skiprows=2, na_values='..')
+        raw = pd.read_csv(electricity_input(ROOT), skiprows=2, na_values='..')
         fossil = raw.loc[(raw['Country/area'] == 'Tajikistan') & (raw.Technology == 'Total Non-Renewable')
                          & (raw['Data Type'] == 'Electricity Generation (GWh)')
                          & (raw.Year == 2024), 'Electricity statistics'].item()

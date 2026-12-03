@@ -42,13 +42,10 @@ No network access is used during reproduction. Explicitly select a different inp
 - `tests/`: independent decimal calculations, malformed-data rejection and checks of every plotted coordinate/bar.
 - `docs/methodology.md`: formulas, styling and scientific limitations.
 - `docs/sources.md`: provenance, retrieval and redistribution terms.
-- `docs/validation.md`: publication checks, original comparisons and repository test results.
-- `docs/original_artifacts.json`: SHA-256 inventory of the untouched original folder.
 - `docs/source_verification.json`: dated live API comparisons, including the Turkmenistan availability check.
 - `docs/reference_run.json`: environment and final artifact hashes.
-- `docs/file_inventory.txt`: final module file list.
 
-The preferred comparison preserves the approved **30 pt bold Times New Roman** geometry, country colors and rectangular border. Its PNG and PDF are produced from the same figure object. Historical dynamics and change charts retain their data, chart types and country colors; their typography is adjusted to the requested bold black Times New Roman style. See the exact comparisons and limitations in [validation](docs/validation.md).
+The preferred comparison preserves the approved **30 pt bold Times New Roman** geometry, country colors and rectangular border. Its PNG and PDF are produced from the same figure object. Historical dynamics and change charts retain their data, chart types and country colors; their typography is adjusted to the requested bold black Times New Roman style.
 
 ## Reuse
 
