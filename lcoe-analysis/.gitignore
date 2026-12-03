@@ -1,3 +1,13 @@
-.venv/
 __pycache__/
-rebuild/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+__MACOSX/
+*.log
+*.tmp
+/outputs/country_mc_samples.csv
+/outputs/regional_mc_samples.csv
+/data/raw/*.tif
+/data/raw/.raster-*/

@@ -1,0 +1,21 @@
+ISO3,Technology,Basis,Year,IRENASTAT_value,Weight,Status
+KAZ,Solar PV,Electrical Installed Capacity (MW),2024,1228.81,0.2782133630985399,COMPLETE
+KGZ,Solar PV,Electrical Installed Capacity (MW),2024,0.08,1.8112701758516933e-05,COMPLETE
+TJK,Solar PV,Electrical Installed Capacity (MW),2024,0.22,4.980992983592156e-05,COMPLETE
+TKM,Solar PV,Electrical Installed Capacity (MW),2024,0.11,2.490496491796078e-05,COMPLETE
+UZB,Solar PV,Electrical Installed Capacity (MW),2024,3187.57,0.7216938093049478,COMPLETE
+KAZ,Solar PV,Electricity Generation (GWh),2024,1890.40,0.32282523310222344,REPORTED_ONLY
+KGZ,Solar PV,Electricity Generation (GWh),2024,..,0.0,REPORTED_ONLY
+TJK,Solar PV,Electricity Generation (GWh),2024,..,0.0,REPORTED_ONLY
+TKM,Solar PV,Electricity Generation (GWh),2024,0.20,3.415417193210151e-05,REPORTED_ONLY
+UZB,Solar PV,Electricity Generation (GWh),2024,3965.20,0.6771406127258444,REPORTED_ONLY
+KAZ,Onshore wind,Electrical Installed Capacity (MW),2024,1520.05,0.752202098178939,REPORTED_ONLY
+KGZ,Onshore wind,Electrical Installed Capacity (MW),2024,..,0.0,REPORTED_ONLY
+TJK,Onshore wind,Electrical Installed Capacity (MW),2024,..,0.0,REPORTED_ONLY
+TKM,Onshore wind,Electrical Installed Capacity (MW),2024,..,0.0,REPORTED_ONLY
+UZB,Onshore wind,Electrical Installed Capacity (MW),2024,500.75,0.24779790182106098,REPORTED_ONLY
+KAZ,Onshore wind,Electricity Generation (GWh),2024,4480.79,0.8501818650991672,REPORTED_ONLY
+KGZ,Onshore wind,Electricity Generation (GWh),2024,..,0.0,REPORTED_ONLY
+TJK,Onshore wind,Electricity Generation (GWh),2024,..,0.0,REPORTED_ONLY
+TKM,Onshore wind,Electricity Generation (GWh),2024,..,0.0,REPORTED_ONLY
+UZB,Onshore wind,Electricity Generation (GWh),2024,789.60,0.14981813490083276,REPORTED_ONLY

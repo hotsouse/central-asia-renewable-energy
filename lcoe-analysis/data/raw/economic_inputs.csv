@@ -1,0 +1,11 @@
+ISO3,Technology,TIC,global_TIC,P05,P95,FOM,FOM_price_year,TIC_scope,FOM_scope
+KAZ,Solar PV,667,667,383,1211,11.23,2025,Global proxy,Non-OECD model proxy
+KGZ,Solar PV,667,667,383,1211,11.23,2025,Global proxy,Non-OECD model proxy
+TJK,Solar PV,667,667,383,1211,11.23,2025,Global proxy,Non-OECD model proxy
+TKM,Solar PV,667,667,383,1211,11.23,2025,Global proxy,Non-OECD model proxy
+UZB,Solar PV,640,667,383,1211,11.23,2025,Country weighted TIC,Non-OECD model proxy
+KAZ,Onshore wind,1353,976,632,2208,38,2024,Country weighted TIC,Other non-OECD model proxy
+KGZ,Onshore wind,976,976,632,2208,38,2024,Global proxy,Other non-OECD model proxy
+TJK,Onshore wind,976,976,632,2208,38,2024,Global proxy,Other non-OECD model proxy
+TKM,Onshore wind,976,976,632,2208,38,2024,Global proxy,Other non-OECD model proxy
+UZB,Onshore wind,1382,976,632,2208,38,2024,Country weighted TIC,Other non-OECD model proxy
