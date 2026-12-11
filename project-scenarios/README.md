@@ -39,6 +39,6 @@ python -m pip check
 python -B src/reproduce.py
 ```
 
-To use the publication typeface, set `TNR_FONT_DIR` to a directory containing licensed Times New Roman fonts before running. Matplotlib can use substitute fonts. Rendering may also differ across native library builds.
+To use the publication typeface, set `TNR_FONT_DIR` to a dedicated directory containing only the licensed Times New Roman faces before running. The launcher registers every font file in that directory. Matplotlib can use substitute fonts. Rendering may also differ across native library builds.
 
 The workflow produces 375 scenario rows, 3,000 scenario sensitivity rows and 925 project-year rows. It checks coverage, source IDs and reconciliation, then runs 28 unit tests. These are computational verification checks. Historical capacity hindcasts compare simple benchmarks on observed years. Neither the tests nor the hindcasts empirically validate future project delivery or the scenarios through 2050. See the [implementation guide](docs/scenario_methods.md) for table lineage, limitations and verification results. [Reference manifest](docs/reference_run.json)

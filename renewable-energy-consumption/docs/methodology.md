@@ -12,9 +12,9 @@ The frozen panel comprises M49 countries 398 Kazakhstan, 417 Kyrgyzstan, 762 Taj
 
 1. Read the four named UTF-8 CSV files. Verify indicator, source, unit, nature and reporting metadata.
 2. Require numeric country codes, integer annual coverage, numeric finite percentages within [0,100], correct code/name correspondence and no missing panel fields.
-3. Reject all duplicate country-year records, whether identical or conflicting. An identical duplicate Uzbekistan export was excluded during publication after byte-level SHA-256 equality was established.
+3. Reject duplicate country-year records so that each year contributes at most once to the time summary.
 4. Require exactly 136 unique country-year keys. Sort alphabetically by country, then ascending year. No interpolation, imputation, smoothing, weighting, revision or added country occurs.
-5. Export the original cleaned-data and country-summary schemas without rounding their numeric results. Plot the same validated panel.
+5. Export the validated observations and summaries without further rounding. Requiring a complete panel keeps endpoints and period-average coverage consistent across countries without introducing interpolated values.
 
 ## Summary formulas
 
@@ -23,7 +23,7 @@ For each country's chronologically ordered values x(1990), ..., x(2023):
 - Start and end shares are x(1990) and x(2023).
 - Change in percentage points = x(2023) - x(1990).
 - Relative change (%) = 100 * [x(2023) / x(1990) - 1]. All baseline values are positive.
-- Average share = sum of the 34 annual percentages / 34. This is an unweighted time mean, not a regional or energy-weighted mean.
+- Average share = sum of the 34 annual percentages / 34. This measures the average annual share with equal weight for each year. A pooled energy share would require total consumption for each year.
 - Minimum and maximum use all 34 observations. If tied, the first chronological occurrence supplies the reported year, matching the original code.
 
 The summary is ordered by descending 2023 share. Changes shown on the change chart are rounded to two decimals only for labels. Independent tests use Python Decimal arithmetic from source CSV strings for every summary cell and compare floating results with tolerance 1e-13.
