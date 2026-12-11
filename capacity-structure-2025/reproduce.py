@@ -1,19 +1,20 @@
-"""Reproduce the original four-country capacity composition graphic."""
+"""Render the 2025 capacity composition from either documented input."""
+import argparse
+import csv
 from pathlib import Path
 import os
 import matplotlib
 matplotlib.use("Agg")
 from matplotlib import font_manager
-import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "build"
-OUTPUT_DIR.mkdir(exist_ok=True)
 
 COUNTRIES = ["Kazakhstan", "Kyrgyzstan", "Tajikistan", "Uzbekistan"]
+PLOT_TECHNOLOGIES = ["Hydropower", "Solar PV", "Wind"]
 TECH_MAP = {
     "Renewable hydropower": "Hydropower",
     "Solar photovoltaic": "Solar PV",
@@ -41,49 +42,58 @@ plt.rcParams.update({
 })
 
 
-def read_export(filename: str) -> pd.DataFrame:
-    return pd.read_csv(DATA_DIR / filename, skiprows=[0])
-
-
-def numeric(df, col):
-    out = df.copy()
-    out[col] = pd.to_numeric(out[col], errors="coerce")
-    return out
-
-
 def save(fig, filename):
+    OUTPUT_DIR.mkdir(exist_ok=True)
     fig.savefig(OUTPUT_DIR / filename, dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
 
-def plot_capacity_structure(
-    capacity,
-    font_size=25,
-    label_pad=165,
-    filename="04_capacity_structure_2025.png",
-    legend_y=1.16,
-):
+def primary_shares():
+    import pandas as pd
+
+    data = pd.read_csv(DATA_DIR / "C-ELECCAP_20260908-055900.csv", skiprows=[0])
     value_col = "Electricity capacity statistics"
-    data = numeric(capacity, value_col)
+    data[value_col] = pd.to_numeric(data[value_col], errors="coerce")
     data = data[(data["Year"] == 2025) & data["Country/area"].isin(COUNTRIES)]
 
     data = data[data["Technology"].isin(TECH_MAP)].copy()
     structure = data.pivot_table(index="Country/area", columns="Technology", values=value_col, aggfunc="sum").fillna(0)
     structure = structure.reindex(COUNTRIES).fillna(0)
     structure = structure.rename(columns=TECH_MAP)
-    for col in ("Hydropower", "Solar PV", "Wind"):
+    for col in PLOT_TECHNOLOGIES:
         if col not in structure.columns:
             structure[col] = 0.0
-    structure = structure[["Hydropower", "Solar PV", "Wind"]]
+    structure = structure[PLOT_TECHNOLOGIES]
     totals = structure.sum(axis=1)
     shares = structure.div(totals.replace(0, np.nan), axis=0) * 100
+    return {label: shares[label].fillna(0).to_numpy() for label in PLOT_TECHNOLOGIES}
 
+
+
+def derived_shares():
+    with (BASE_DIR / "outputs" / "capacity_composition.csv").open(newline="") as table:
+        shares = {
+            (row["country"], TECH_MAP[row["technology"]]):
+            float(row["share_of_reported_selected_capacity_percent"] or 0)
+            for row in csv.DictReader(table)
+        }
+    return {
+        label: [shares[country, label] for country in COUNTRIES]
+        for label in PLOT_TECHNOLOGIES
+    }
+
+
+def plot_capacity_structure(
+    shares,
+    font_size=25,
+    label_pad=165,
+    filename="04_capacity_structure_2025.png",
+    legend_y=1.16,
+):
     fig, ax = plt.subplots(figsize=(12, 6.8))
     left = np.zeros(len(COUNTRIES))
-    labels = ["Hydropower", "Solar PV", "Wind"]
-
-    for label in labels:
-        vals = shares[label].fillna(0).to_numpy()
+    for label in PLOT_TECHNOLOGIES:
+        vals = shares[label]
         ax.barh(COUNTRIES, vals, left=left, label=label, edgecolor="white", linewidth=0.8)
         left += vals
 
@@ -110,9 +120,16 @@ def plot_capacity_structure(
 
 
 if __name__ == "__main__":
-    capacity = read_export("C-ELECCAP_20260908-055900.csv")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--from-derived-table", action="store_true",
+                        help="Render from the archived shares instead of the IRENASTAT extract.")
+    args = parser.parse_args()
+    if args.from_derived_table:
+        shares = derived_shares()
+    else:
+        shares = primary_shares()
     plot_capacity_structure(
-        capacity,
+        shares,
         font_size=30,
         label_pad=165,
         filename="04_capacity_structure_2025_font30.png",

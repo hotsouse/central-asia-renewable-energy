@@ -1,6 +1,6 @@
 {
   "reference_id": "project-scenarios-v4.2-2026-12-01",
-  "comparison_release": "CA_RE_2050 v4.1 submission package",
+  "comparison_release": "CA_RE_2050 v4.1",
   "comparison_manifest_sha256": "f72d0a04481fc3dfc6885a0c9468353918b95dca00fc84007bb5781d18ffdd36",
   "verification": {
     "command": "python -B src/reproduce.py",
@@ -17,7 +17,6 @@
     "comparison_rtol": 1e-12,
     "comparison_atol": 1e-10,
     "nominal_generation_max_abs_difference_GWh": 7.275957614183426e-12,
-    "finalization": "Documentation and release metadata only. Numerical inputs, tables and figures match the reviewed candidate.",
     "reference_rendering": "macOS arm64, pinned Python packages and locally registered Times New Roman font files"
   },
   "v4.1_output_comparison": {
@@ -187,5 +186,9 @@
   "shared_input": {
     "path": "../generation-forecast/data/raw/ELEC-C_20261019-070746.csv",
     "sha256": "2bdad46f9a6b7eb07a5b409c1f8e432ecfebcbc35305f9381c1f7995d120174c"
+  },
+  "project_register_documentation_sha256": {
+    "data/inputs/project_inputs.csv": "45a0f3fb0501c38f523d60c1ba039df3c13d4c29b693464a56d17d84cb39351d",
+    "data/processed/projects.csv": "2b32ed29aaecf57e4cc32d34a780277ed9fe45e2faa4bb93eed3bd10a6eba995"
   }
 }

@@ -4,7 +4,7 @@ from pathlib import Path
 import json
 import pandas as pd
 
-def approved_family(url):
+def publisher_family(url):
  u=urlparse(str(url));h=(u.hostname or '').lower();path=u.path
  if u.scheme!='https':return None
  if h=='www.unfccc.int' and path=='/sites/default/files/2025-10/NDC3.0_Kyrgyzstan_English_30-09-2025%20%282%29.pdf':return 'Government of the Kyrgyz Republic (NDC depositary)'
@@ -29,8 +29,8 @@ def approved_family(url):
 
 def validate_source_table(sources):
  if sources.id.duplicated().any():raise ValueError('Duplicate source IDs')
- family=sources.url.map(approved_family)
- if family.isna().any():raise ValueError('Publisher outside user-approved list: '+','.join(sources.loc[family.isna(),'id']))
+ family=sources.url.map(publisher_family)
+ if family.isna().any():raise ValueError('Publisher outside the source register policy: '+','.join(sources.loc[family.isna(),'id']))
  return family
 
 def validate(root):

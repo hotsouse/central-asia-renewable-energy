@@ -4,11 +4,11 @@ Reviewed on **1 December 2026**.
 
 ## Frozen files and attribution
 
-Every raw row identifies **IEA (2025), World Energy Balances** as its source. The actual indicator distribution platform is the **UNSD Global SDG Indicators Database / UN SDG Data Portal**, not an IEA World Energy Balances export. The CSV naming, series code, SDG fields and attributes agree with the UNSD export format; all 136 archived values, country-years and source strings were independently matched against the official UNSD API. The original browser download URL and download date are absent from the archive and cannot be proved. The platform identification is based on the matching schema and verified official records, not a fabricated download log.
+Every raw row identifies **IEA (2025), World Energy Balances** as its source. The actual indicator distribution platform is the **UNSD Global SDG Indicators Database / UN SDG Data Portal**, not an IEA World Energy Balances export. The CSV naming, series code, SDG fields and attributes agree with the UNSD export format; all 136 archived values, country-years and source strings were independently matched against the official UNSD API.
 
 Suggested attribution: **IEA (2025), World Energy Balances, as distributed in the UNSD Global SDG Indicators Database (EG_FEC_RNEW, SDG 7.2.1), reference UNdata. Frozen extracts supplied with the original analysis; all observations verified against the UNSD API on 1 December 2026. Processing and figures by this repository's renewable-energy-consumption module.** No institutional endorsement is implied.
 
-The original input is `Total Final Energy Consumption-20261201T043021Z-1-001.zip` and its extracted `Total Final Energy Consumption` folder. The archive name carries a 1 December 2026 packaging timestamp. This is not evidence of when the indicator CSVs were downloaded. The original extraction date is recorded as unknown.
+The original extraction date and rationale for the four-country selection are undocumented. Turkmenistan observations are available from UNSD.
 
 ## Official resources and retrieval
 

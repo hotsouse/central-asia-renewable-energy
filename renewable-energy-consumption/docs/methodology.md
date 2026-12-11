@@ -30,13 +30,13 @@ The summary is ordered by descending 2023 share. Changes shown on the change cha
 
 ## Figures
 
-Country colors are Kazakhstan #176b87, Kyrgyzstan #f28e2b, Tajikistan #5b8e7d and Uzbekistan #c94c4c. All text is English. Comparison: original 12 x 7 inch canvas, 30 pt bold Times New Roman text, 300 dpi PNG, white background, horizontal bars of height 0.68 and original margins/grid/border. The PDF is saved from the same figure at the same point in the run. No font files are distributed; normal PDF glyph subsets may be embedded by Matplotlib.
+Country colors are Kazakhstan #176b87, Kyrgyzstan #f28e2b, Tajikistan #5b8e7d and Uzbekistan #c94c4c. Comparison: 12 x 7 inch canvas, 30 pt bold Times New Roman text, 300 dpi PNG, white background, horizontal bars of height 0.68 and a rectangular border. The PDF is saved from the same figure at the same point in the run. No font files are distributed; normal PDF glyph subsets may be embedded by Matplotlib.
 
-Dynamics: four unaltered annual series, original 12 x 6.5 inch canvas, line width 2.2 and 180 dpi. Change: original horizontal-bar chart, 10 x 5.5 inches and 180 dpi, with labels in percentage points. These two charts receive the requested bold black Times New Roman and darker rectangular border. The change axis is given sufficient space to contain the longest annotation. These explicit presentation changes do not change values or calculations. No alternative comparison versions are generated.
+Dynamics: four annual series, 12 x 6.5 inch canvas, line width 2.2 and 180 dpi. Change: horizontal bars, 10 x 5.5 inches and 180 dpi, with labels in percentage points. Both charts use bold black Times New Roman and a rectangular border.
 
 ## Limitations
 
-The archive contains no download log, release identifier or explanation for the four-country selection. The timestamp in the archive filename identifies the archive packaging/export name, not a verified source-data extraction time. Source vintage 2025 and final observation year 2023 are known from the data. API comparisons on 1 December 2026 verify the observations at that date; they do not establish the original download date.
+Source vintage is 2025 and the final observation year is 2023. See the [provenance record](sources.md) for verification and coverage.
 
 Turkmenistan data exist in the live UNSD API for 1990-2023. No Turkmenistan extract is present in the supplied archive. The historical reason for excluding it cannot be established, so the module preserves the original country scope without inventing a reason or describing it as complete Central Asian coverage.
 

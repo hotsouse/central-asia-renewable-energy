@@ -2,7 +2,7 @@
 
 A frozen, reproducible analysis of SDG indicator **7.2.1 / EG_FEC_RNEW** for Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, 1990-2023. There are 136 observations, with 34 years per country. This measures the renewable share of **all final energy consumption**, not renewable electricity generation share. Source: **IEA (2025), World Energy Balances**, distributed through the **UNSD Global SDG Indicators Database / UN SDG Data Portal**. Reference: **UNdata**.
 
-The original observations and calculations are preserved. No data were updated, interpolated or imputed. All 136 observations and their source attribution matched the live UNSD API on 1 December 2026. The original download date and the reason for selecting only four countries are unknown. Turkmenistan is absent from the supplied archive but has observations in the live database; its omission must not be interpreted as data unavailability.
+The original observations and calculations are preserved. No data were updated, interpolated or imputed. All 136 observations and their source attribution matched the live UNSD API on 1 December 2026. The original download date and the reason for selecting only four countries are unknown. Turkmenistan has UNSD observations and is outside this four-country panel.
 
 | Country | 1990 (%) | 2023 (%) | Change (percentage points) |
 |---|---:|---:|---:|
@@ -44,8 +44,6 @@ No network access is used during reproduction. Explicitly select a different inp
 - `docs/sources.md`: provenance, retrieval and redistribution terms.
 - `docs/source_verification.json`: dated live API comparisons, including the Turkmenistan availability check.
 - `docs/reference_run.json`: environment and final artifact hashes.
-
-The preferred comparison preserves the approved **30 pt bold Times New Roman** geometry, country colors and rectangular border. Its PNG and PDF are produced from the same figure object. Historical dynamics and change charts retain their data, chart types and country colors; their typography is adjusted to the requested bold black Times New Roman style.
 
 ## Reuse
 
